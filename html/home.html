@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RiaMusic</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="logo">RiaMusic</div>
+
+        <nav>
+            <ul class="menu">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="genre.html">Genre</a></li>
+                <li><a href="albums.html">Albums</a></li>
+                <li><a href="artists.html">Artists</a></li>
+                <li><a href="playlist.html">Playlist</a></li>
+                <li><a href="library.html">Library</a></li>
+                <li><a href="liked-songs.html">❤️ Liked Songs</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- HEADER -->
+        <header class="header">
+            <div class="search-box">
+                <input type="search" placeholder="Search your favourite songs...">
+            </div>
+
+            <div class="right-menu">
+                <button>🔔</button>
+
+                <div class="profile">
+                    <button>Profile</button>
+                    <div class="dropdown-menu">
+                        <a href="account.html">Account</a>
+                        <a href="recents.html">Recents</a>
+                        <a href="settings.html">Settings</a>
+                        <a href="logout.html">Logout</a>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- GREETING -->
+        <section class="greeting">
+            <h1>Good Morning!</h1>
+            <p>Start your day with beautiful music.</p>
+        </section>
+
+        <!-- EXPLORE MUSIC -->
+        <section class="explore-section">
+            <div class="explore-text">
+                <h2>Explore Music</h2>
+                <p>
+                    Discover new music, explore different genres
+                    and find your favourite songs.
+                </p>
+                <h3>Find Your Vibe 🎧</h3>
+            </div>
+
+            <div class="explore-banner">
+                <img src="../Assets/music-banner.jpg" alt="Music Banner">
+                <div class="banner-text">
+                    <h2>Discover Your Next Favourite Song</h2>
+                    <p>Feel the beat. Live the music.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- RECOMMENDED SONGS -->
+        <section class="recommended">
+            <h2>Recommended Songs</h2>
+
+            <div class="song-container">
+
+                <div class="song-card" data-group="recommended" data-index="0">
+                    <img src="../Assets/bavra-mann.jfif" alt="Song">
+                    <h3>Bavra Mann</h3>
+                    <p>Swanand Kirkire</p>
+                </div>
+
+                <div class="song-card" data-group="recommended" data-index="1">
+                    <img src="../Assets/dooron dooron.jfif" alt="Song">
+                    <h3>Dooron Dooron</h3>
+                    <p>Paresh Pahuja</p>
+                </div>
+
+                <div class="song-card" data-group="recommended" data-index="2">
+                    <img src="../Assets/Khat.jfif" alt="Song">
+                    <h3>Khat</h3>
+                    <p>Navjot Ahuja</p>
+                </div>
+
+                <div class="song-card" data-group="recommended" data-index="3">
+                    <img src="../Assets/vaaroon forever.jfif" alt="Song">
+                    <h3>Vaaroon Forever</h3>
+                    <p>Romy, Shreya Ghoshal</p>
+                </div>
+
+                <div class="song-card" data-group="recommended" data-index="4">
+                    <img src="../Assets/Saibo (Times of Music Version).jfif" alt="Song">
+                    <h3>Saibo</h3>
+                    <p>Palash Sen</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- TRENDING SONGS -->
+        <section class="trending">
+            <h2>Trending Songs</h2>
+
+            <div class="song-container">
+
+                <div class="song-card" data-group="trending" data-index="0">
+                    <img src="../assets/tum-ho-toh.jfif" alt="Song">
+                    <h3>Tum Ho Toh</h3>
+                    <p>Vishal Mishra and Hansika Pareek</p>
+                </div>
+
+                <div class="song-card" data-group="trending" data-index="1">
+                    <img src="../Assets/song2.jpg" alt="Song">
+                    <h3>Song Name 2</h3>
+                    <p>Singer Name 2</p>
+                </div>
+
+                <div class="song-card" data-group="trending" data-index="2">
+                    <img src="../Assets/song3.jpg" alt="Song">
+                    <h3>Song Name 3</h3>
+                    <p>Singer Name 3</p>
+                </div>
+
+                <div class="song-card" data-group="trending" data-index="3">
+                    <img src="../Assets/song4.jpg" alt="Song">
+                    <h3>Song Name 4</h3>
+                    <p>Singer Name 4</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SUGGESTED ARTISTS -->
+        <section class="suggested-artists">
+            <h2>Suggested Artists</h2>
+
+            <div class="artist-container">
+                  
+                <a href="artist.html?artist=arijit" class="artist-card">
+                <div class="artist-card">
+                    <img src="../assets/arijit.jfif" alt="Artist">
+                    <h3>Arijit Singh</h3>
+                    <p>Artist</p>
+                </div>
+                </a>
+
+                <a href="artist.html?artist=shreya" class="artist-card">
+                <div class="artist-card">
+                    <img src="../assets/shreya.jfif" alt="Artist">
+                    <h3>Shreya Ghoshal</h3>
+                    <p>Artist</p>
+                </div>
+                </a>
+
+                <a href="artist.html?artist=sonu" class="artist-card">
+                <div class="artist-card">
+                    <img src="../assets/sonu.jfif" alt="Artist">
+                    <h3>Sonu Nigam</h3>
+                    <p>Artist</p>
+                </div>
+                </a>
+ 
+                <a href="artist.html?artist=shaan" class="artist-card">
+                <div class="artist-card">
+                    <img src="../assets/shaan.jfif" alt="Artist">
+                    <h3>Shaan</h3>
+                    <p>Artist</p>
+                </div>
+                </a>
+
+                <a href="artist.html?artist=rafi" class="artist-card">
+                <div class="artist-card">
+                    <img src="../assets/mohmad-rafi.jfif" alt="Artist">
+                    <h3>Mohammed Rafi</h3>
+                    <p>Artist</p>
+                </div>
+                </a>
+
+            </div>
+        </section>
+
+        <!-- SUGGESTED PLAYLISTS -->
+        <section class="suggested-playlists">
+            <h2>Suggested Playlists</h2>
+
+            <div class="playlist-container">
+
+                <div class="playlist-card">
+                    <a href="90s.html">
+                        <img src="../Assets/90s.jpg" alt="90s Playlist">
+                        <h3>90s Hits</h3>
+                        <p>90s Best Songs</p>
+                    </a>
+                </div>
+
+                <div class="playlist-card">
+                    <a href="80s.html">
+                        <img src="../Assets/80s.jpg" alt="80s Playlist">
+                        <h3>80s Hits</h3>
+                        <p>80s Best Songs</p>
+                    </a>
+                </div>
+
+                <div class="playlist-card">
+                    <a href="punjabi.html">
+                        <img src="../Assets/punjabi.jpg" alt="Punjabi Playlist">
+                        <h3>Punjabi Hits</h3>
+                        <p>Best Punjabi Songs</p>
+                    </a>
+                </div>
+
+                <div class="playlist-card">
+                    <a href="gujarati.html">
+                        <img src="../Assets/gujarati.jpg" alt="Gujarati Playlist">
+                        <h3>Gujarati Hits</h3>
+                        <p>Best Gujarati Songs</p>
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- NOW PLAYING SIDE PANEL -->
+    <aside class="now-playing-panel">
+
+        <h2>Now Playing</h2>
+
+        <img id="sidecover"
+             src="../Assets/bavra-mann.jfif"
+             alt="Song Cover">
+
+        <h3 id="sidesongname">Bavra Mann</h3>
+        <p id="sideartistname">Swanand Kirkire</p>
+
+        <div class="side-extra-controls">
+            <button onclick="toggleShuffle()" id="sideshufflebtn">🔀</button>
+            <button onclick="toggleRepeat()" id="siderepeatbtn">🔁</button>
+            <button onclick="toggleLike()" id="sidelikebtn">♡</button>
+        </div>
+
+        <div class="side-controls">
+            <button onclick="previousSong()">⏮</button>
+            <button onclick="togglePlay()" id="sideplaybtn">▶</button>
+            <button onclick="nextSong()">⏭</button>
+        </div>
+
+    </aside>
+
+    <!-- BOTTOM MUSIC PLAYER -->
+    <footer class="music-player">
+
+        <div class="player-song">
+            <img id="bottomcover"
+                 src="../Assets/bavra-mann.jfif"
+                 alt="Song Cover">
+
+            <div>
+                <h4 id="bottomsongname">Bavra Mann</h4>
+                <p id="bottomartistname">Swanand Kirkire</p>
+            </div>
+        </div>
+
+        <div class="player-middle">
+
+            <div class="player-controls">
+                <button onclick="toggleShuffle()" id="shufflebtn">🔀</button>
+                <button onclick="previousSong()">⏮</button>
+                <button onclick="togglePlay()" id="playbtn">▶</button>
+                <button onclick="nextSong()">⏭</button>
+                <button onclick="toggleRepeat()" id="repeatbtn">🔁</button>
+                <button onclick="toggleLike()" id="likebtn">♡</button>
+            </div>
+
+            <div class="progress-area">
+                <span id="currenttime">0:00</span>
+
+                <input id="progress"
+                       type="range"
+                       min="0"
+                       max="100"
+                       value="0">
+
+                <span id="duration">0:00</span>
+            </div>
+
+        </div>
+
+        <div class="player-volume">
+            <span>🔊</span>
+
+            <input id="volume"
+                   type="range"
+                   min="0"
+                   max="1"
+                   step="0.01"
+                   value="1">
+        </div>
+
+    </footer>
+
+</div>
+
+<!-- AUDIO -->
+<audio id="mainaudio"></audio>
+
+<!-- JAVASCRIPT -->
+<script src="../javascript/music.js"></script>
+
+</body>
+</html>
