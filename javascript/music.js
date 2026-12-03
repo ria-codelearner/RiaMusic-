@@ -33,28 +33,28 @@ const recommendedSongs = [
 
 const trendingSongs = [
     {
-        name: "Tum Ho Toh",
-        artist: "Vishal Mishra and Hansika Pareek",
-        file: "../audio/Tum Ho Toh.mp3",
-        cover: "../assets/tum-ho-toh.jfif"
+        name: "Bavra Mann",
+        artist: "Swanand Kirkire",
+        file: "../audio/Bavra-maan.mp3",
+        cover: "../assets/bavra-mann.jfif"
     },
     {
-        name: "Song Name 2",
-        artist: "Singer Name 2",
-        file: "../audio/song2.mp3",
-        cover: "../assets/song2.jpg"
+        name: "Dooron Dooron",
+        artist: "Paresh Pahuja",
+        file: "../audio/Dooron Dooron Unplugged.mp3",
+        cover: "../assets/dooron dooron.jfif"
     },
     {
-        name: "Song Name 3",
-        artist: "Singer Name 3",
-        file: "../audio/song3.mp3",
-        cover: "../assets/song3.jpg"
+        name: "Khat",
+        artist: "Navjot Ahuja",
+        file: "../audio/Khat.mp3",
+        cover: "../assets/Khat.jfif"
     },
     {
-        name: "Song Name 4",
-        artist: "Singer Name 4",
-        file: "../audio/song4.mp3",
-        cover: "../assets/song4.jpg"
+        name: "Vaaroon Forever",
+        artist: "Romy, Shreya Ghoshal",
+        file: "../audio/Vaaroon Forever.mp3",
+        cover: "../assets/vaaroon forever.jfif"
     }
 ];
 

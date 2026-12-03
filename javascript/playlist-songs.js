@@ -25,13 +25,6 @@ const playlists = {
             file: "../audio/Saibo__Times_of_Music_Version_.mp3",
             cover: "../assets/Saibo (Times of Music Version).jfif"
         },
-        {
-            id: "tum-ho-toh",
-            name: "Tum Ho Toh",
-            artist: "Unknown",
-            file: "../audio/Tum Ho Toh.mp3",
-            cover: "../assets/tum-ho-toh.jfif"
-        }
     ],
     party: [],
     sad: [

@@ -15,11 +15,11 @@ const searchPlaylists = [
 
 // ARTIST DATA
 const searchArtists = [
-    { key: "arijit", name: "Arijit Singh", cover: "../assets/arijit.jpg" },
-    { key: "shreya", name: "Shreya Ghoshal", cover: "../assets/shreya.jpg" },
-    { key: "sonu", name: "Sonu Nigam", cover: "../assets/sonu.jpg" },
-    { key: "shaan", name: "Shaan", cover: "../assets/shaan.jpg" },
-    { key: "rafi", name: "Mohammed Rafi", cover: "../assets/rafi.jpg" }
+    { key: "arijit", name: "Arijit Singh", cover: "../assets/arijit.jfif" },
+    { key: "shreya", name: "Shreya Ghoshal", cover: "../assets/shreya.jfif" },
+    { key: "sonu", name: "Sonu Nigam", cover: "../assets/sonu.jfif" },
+    { key: "shaan", name: "Shaan", cover: "../assets/shaan.jfif" },
+    { key: "rafi", name: "Mohammed Rafi", cover: "../assets/mohmad-rafi.jfif" }
 ];
 
 // HOME SONG DATA
@@ -146,7 +146,7 @@ function displaySearchResults(query) {
         item.className = "search-result-item";
 
         const img = document.createElement("img");
-        img.src = "../assets/playlist.jpg";
+        img.src = "../assets/banner.jfif";
         img.alt = playlist.name;
 
         const info = document.createElement("div");

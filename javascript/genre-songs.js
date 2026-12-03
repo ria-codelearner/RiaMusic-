@@ -37,13 +37,6 @@ const genreSongs = {
             file: "../audio/Saibo__Times_of_Music_Version_.mp3",
             cover: "../assets/Saibo (Times of Music Version).jfif"
         },
-        {
-            id: "tum-ho-toh",
-            name: "Tum Ho Toh",
-            artist: "Vishal Mishra and Hansika Pareek",
-            file: "../audio/Tum Ho Toh.mp3",
-            cover: "../assets/tum-ho-toh.jfif"
-        }
     ],
 
     party: [],
