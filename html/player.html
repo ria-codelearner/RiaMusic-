@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="../css/player.css">
+</head>
+
+<body>
+
+    <footer class="music-player">
+
+        <div class="player-song">
+            <img id="bottomcover"
+                 src="../Assets/bavra-mann.jfif"
+                 alt="Song Cover">
+
+            <div>
+                <h4 id="bottomsongname">Bavra Mann</h4>
+                <p id="bottomartistname">Swanand Kirkire</p>
+            </div>
+        </div>
+
+        <div class="player-middle">
+
+            <div class="player-controls">
+                <button onclick="toggleShuffle()" id="shufflebtn">🔀</button>
+                <button onclick="previousSong()">⏮</button>
+                <button onclick="togglePlay()" id="playbtn">▶</button>
+                <button onclick="nextSong()">⏭</button>
+                <button onclick="toggleRepeat()" id="repeatbtn">🔁</button>
+                <button onclick="toggleLike()" id="likebtn">♡</button>
+            </div>
+
+            <div class="progress-area">
+                <span id="currenttime">0:00</span>
+
+                <input id="progress" type="range"
+                       min="0" max="100" value="0">
+
+                <span id="duration">0:00</span>
+            </div>
+
+        </div>
+
+        <div class="player-volume">
+            <span>🔊</span>
+
+            <input id="volume" type="range"
+                   min="0" max="1" step="0.01" value="1">
+        </div>
+
+    </footer>
+
+    <audio id="mainaudio"></audio>
+
+    <script src="../javascript/player.js"></script>
+
+</body>
+</html>

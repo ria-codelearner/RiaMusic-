@@ -1,0 +1,134 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: transparent;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.now-playing-panel {
+    width: 100%;
+    min-height: 100vh;
+    background: #181818;
+    padding: 25px 18px;
+    border-left: 1px solid #292929;
+}
+
+.now-playing-panel h2 {
+    font-size: 21px;
+    margin-bottom: 30px;
+}
+
+.now-playing-content {
+    text-align: center;
+}
+
+.now-playing-content img {
+    width: 100%;
+    max-width: 260px;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 22px;
+}
+
+.now-playing-content h3 {
+    font-size: 20px;
+    margin-bottom: 8px;
+    overflow-wrap: anywhere;
+}
+
+.now-playing-content > p {
+    color: #aaa;
+    font-size: 14px;
+}
+
+.side-controls {
+    margin-top: 25px;
+}
+
+.side-extra-controls {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 18px;
+}
+
+.side-main-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 22px;
+}
+
+.side-controls button {
+    background: transparent;
+    color: #bdbdbd;
+    border: none;
+    font-size: 21px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.side-controls button:hover {
+    color: #1db954;
+}
+
+#sidePlayBtn {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background: white;
+    color: black;
+    font-size: 20px;
+}
+
+#sidePlayBtn:hover {
+    background: #1db954;
+    color: white;
+}
+
+#sideShuffleBtn.active,
+#sideRepeatBtn.active {
+    color: #1db954;
+}
+
+#sideLikeBtn.liked {
+    color: #ff3b65;
+}
+
+.side-progress-area {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-top: 25px;
+}
+
+.side-progress-area span {
+    color: #aaa;
+    font-size: 11px;
+    width: 35px;
+}
+
+.side-progress-area input {
+    flex: 1;
+    min-width: 0;
+    accent-color: #1db954;
+    cursor: pointer;
+}
+
+.side-song-info {
+    margin-top: 28px;
+    padding: 18px;
+    background: #242424;
+    border-radius: 10px;
+}
+
+.side-song-info p {
+    color: #aaa;
+    font-size: 13px;
+    line-height: 1.5;
+}

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Now Playing - RiaMusic</title>
+    <link rel="stylesheet" href="../css/now-playing.css">
+</head>
+<body>
+
+    <aside class="now-playing-panel">
+
+        <h2>Now Playing</h2>
+
+        <div class="now-playing-content">
+
+            <img
+                id="sideCover"
+                src="../assets/bavra-mann.jfif"
+                alt="Song Cover"
+            >
+
+            <h3 id="sideSongName">Bavra Mann</h3>
+            <p id="sideArtistName">Swanand Kirkire</p>
+
+            <!-- SONG CONTROLS -->
+            <div class="side-controls">
+
+                <div class="side-extra-controls">
+                    <button id="sideShuffleBtn" onclick="sideToggleShuffle()">🔀</button>
+                    <button id="sideLikeBtn" onclick="sideToggleLike()">♡</button>
+                </div>
+
+                <div class="side-main-controls">
+                    <button onclick="sidePreviousSong()">⏮</button>
+                    <button id="sidePlayBtn" onclick="sideTogglePlay()">▶</button>
+                    <button onclick="sideNextSong()">⏭</button>
+                    <button id="sideRepeatBtn" onclick="sideToggleRepeat()">🔁</button>
+                </div>
+
+            </div>
+
+            <!-- PROGRESS BAR -->
+            <div class="side-progress-area">
+
+                <span id="sideCurrentTime">0:00</span>
+
+                <input
+                    type="range"
+                    id="sideProgress"
+                    min="0"
+                    max="100"
+                    value="0"
+                >
+
+                <span id="sideDuration">0:00</span>
+
+            </div>
+
+            <div class="side-song-info">
+                <p>Enjoy your favourite music 🎧</p>
+            </div>
+
+        </div>
+
+    </aside>
+
+    <script src="../javascript/now-playing.js"></script>
+
+</body>
+</html>
