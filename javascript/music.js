@@ -33,28 +33,28 @@ const recommendedSongs = [
 
 const trendingSongs = [
     {
-        name: "Bavra Mann",
-        artist: "Swanand Kirkire",
-        file: "../audio/Bavra-maan.mp3",
-        cover: "../assets/bavra-mann.jfif"
+        name: "For A Reason",
+        artist: "Karan Aujla, Ikky",
+        file: "../audio/For A Reason.mp3",
+        cover: "../assets/for a reason.jfif"
     },
     {
-        name: "Dooron Dooron",
-        artist: "Paresh Pahuja",
-        file: "../audio/Dooron Dooron Unplugged.mp3",
-        cover: "../assets/dooron dooron.jfif"
+        name: "Dilruba Dilnasheen",
+        artist: "Rito Riba, Siddhant Kaushal",
+        file: "../audio/Dilruba Dilnasheen.mp3",
+        cover: "../assets/dilruba dilnasheen.jfif"
     },
     {
-        name: "Khat",
-        artist: "Navjot Ahuja",
-        file: "../audio/Khat.mp3",
-        cover: "../assets/Khat.jfif"
+        name: "Sahiba",
+        artist: "Aditya Rikhar",
+        file: "../audio/Sahiba.mp3",
+        cover: "../assets/sahiba.jfif"
     },
     {
-        name: "Vaaroon Forever",
-        artist: "Romy, Shreya Ghoshal",
-        file: "../audio/Vaaroon Forever.mp3",
-        cover: "../assets/vaaroon forever.jfif"
+        name: "Tum Ho Toh",
+        artist: "Vishal Mishra, Hansika Pareek",
+        file: "../audio/Tum Ho Toh.mp3",
+        cover: "../assets/tum-ho-toh.jfif"
     }
 ];
 
