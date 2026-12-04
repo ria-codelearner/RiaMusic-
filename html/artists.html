@@ -10,44 +10,78 @@
 </head>
 <body>
 
-    <header class="artists-header">
-        <h1>Explore Artists 🎤</h1>
-        <p>Discover music from your favourite singers</p>
-    </header>
+    <!-- ARTISTS LIST SECTION -->
 
-    <main class="artists-container">
+    <section id="artistsSection">
 
-        <a href="artist.html?artist=arijit" class="artist-card">
-            <img src="../assets/arijit.jfif" alt="Arijit Singh">
-            <h2>Arijit Singh</h2>
-            <p>Melody King</p>
-        </a>
+        <header class="artists-header">
+            <a href="home.html" class="back-btn">← Back to Home</a>
 
-        <a href="artist.html?artist=shreya" class="artist-card">
-            <img src="../assets/shreya.jfif" alt="Shreya Ghoshal">
-            <h2>Shreya Ghoshal</h2>
-            <p>Queen of Melody</p>
-        </a>
+            <h1>Explore Artists 🎤</h1>
+            <p>Discover music from your favourite singers</p>
+        </header>
 
-        <a href="artist.html?artist=sonu" class="artist-card">
-            <img src="../assets/sonu.jfif" alt="Sonu Nigam">
-            <h2>Sonu Nigam</h2>
-            <p>Versatile Singer</p>
-        </a>
+        <main class="artists-container">
 
-        <a href="artist.html?artist=shaan" class="artist-card">
-            <img src="../assets/shaan.jfif" alt="Shaan">
-            <h2>Shaan</h2>
-            <p>Melodious Voice</p>
-        </a>
+            <a href="?artist=arijit" class="artist-card">
+                <img src="../assets/arijit.jfif" alt="Arijit Singh">
+                <h2>Arijit Singh</h2>
+                <p>Melody King</p>
+            </a>
 
-        <a href="artist.html?artist=rafi" class="artist-card">
-            <img src="../assets/mohmad-rafi.jfif" alt="Mohammed Rafi">
-            <h2>Mohammed Rafi</h2>
-            <p>Legendary Singer</p>
-        </a>
+            <a href="?artist=shreya" class="artist-card">
+                <img src="../assets/shreya.jfif" alt="Shreya Ghoshal">
+                <h2>Shreya Ghoshal</h2>
+                <p>Queen of Melody</p>
+            </a>
 
-    </main>
+            <a href="?artist=sonu" class="artist-card">
+                <img src="../assets/sonu.jfif" alt="Sonu Nigam">
+                <h2>Sonu Nigam</h2>
+                <p>Versatile Singer</p>
+            </a>
+
+            <a href="?artist=shaan" class="artist-card">
+                <img src="../assets/shaan.jfif" alt="Shaan">
+                <h2>Shaan</h2>
+                <p>Melodious Voice</p>
+            </a>
+
+            <a href="?artist=rafi" class="artist-card">
+                <img src="../assets/mohmad-rafi.jfif" alt="Mohammed Rafi">
+                <h2>Mohammed Rafi</h2>
+                <p>Legendary Singer</p>
+            </a>
+
+        </main>
+    </section>
+
+
+    <!-- ARTIST SONGS SECTION -->
+
+    <section id="artistSongsSection" style="display:none;">
+
+        <header class="artist-header">
+
+            <button class="back-btn" onclick="showArtists()">
+                ← Back to Artists
+            </button>
+            <h1 id="artistName">Artist Songs</h1>
+
+            <p>Popular Songs</p>
+
+        </header>
+
+        <main class="artist-page">
+            <div class="song-container" id="songContainer"></div>
+        </main>
+
+    </section>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="../javascript/artists.js"></script>
 
 </body>
 </html>

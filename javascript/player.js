@@ -12,6 +12,17 @@ let likedSongs = JSON.parse(
 const playbtn = document.getElementById("playbtn");
 const progress = document.getElementById("progress");
 const volume = document.getElementById("volume");
+const bottomCover = document.getElementById("bottomcover");
+const bottomSongName = document.getElementById("bottomsongname");
+const bottomArtistName = document.getElementById("bottomartistname");
+
+// INITIAL PLAYER DISPLAY
+
+bottomCover.style.display = "none";
+bottomSongName.innerText = "Play Your Song 🎵";
+bottomArtistName.innerText = "";
+
+playbtn.innerText = "▶";
 
 // SEND CURRENT SONG TO SIDE PANEL
 
@@ -125,9 +136,11 @@ function playSong(index) {
 
     const song = currentQueue[currentIndex];
 
-    document.getElementById("bottomcover").src = song.cover;
-    document.getElementById("bottomsongname").innerText = song.name;
-    document.getElementById("bottomartistname").innerText = song.artist;
+    bottomCover.src = song.cover;
+    bottomCover.style.display = "block";
+
+    bottomSongName.innerText = song.name;
+    bottomArtistName.innerText = song.artist;
 
     sendNowPlaying(song);
 

@@ -11,6 +11,19 @@ const sideProgress = document.getElementById("sideProgress");
 const sideCurrentTime = document.getElementById("sideCurrentTime");
 const sideDuration = document.getElementById("sideDuration");
 
+// INITIAL SIDE PANEL DISPLAY
+
+sideCover.style.display = "none";
+sideSongName.innerText = "Play Your Song 🎵";
+sideArtistName.innerText = "";
+
+sidePlayBtn.innerText = "▶";
+sideLikeBtn.innerText = "♡";
+sideProgress.value = 0;
+
+sideCurrentTime.innerText = "0:00";
+sideDuration.innerText = "0:00";
+
 // SEND CONTROL COMMAND TO MAIN PAGE
 
 function sendPlayerCommand(action) {
@@ -79,6 +92,8 @@ window.addEventListener("message", function(event) {
         if (!song) return;
 
         sideCover.src = song.cover;
+        sideCover.style.display = "block";
+
         sideSongName.innerText = song.name;
         sideArtistName.innerText = song.artist;
     }

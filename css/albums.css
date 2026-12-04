@@ -1,3 +1,5 @@
+/* COMMON CSS */
+
 * {
     margin: 0;
     padding: 0;
@@ -9,23 +11,39 @@ body {
     color: white;
     font-family: Arial, sans-serif;
     min-height: 100vh;
+    padding: 30px;
 }
 
-/* HEADER */
+/* ALBUMS HEADER */
 
 .albums-header {
-    padding: 30px;
+    padding: 30px 0;
     margin-bottom: 15px;
 }
 
-.albums-header h1 {
+.albums-header h1,
+.album-header h1 {
     font-size: 32px;
     margin-bottom: 10px;
 }
 
-.albums-header p {
+.albums-header p,
+.album-header p {
     color: #c5b8d8;
     font-size: 15px;
+}
+
+/* BACK BUTTON */
+
+.back-btn {
+    display: inline-block;
+    color: #1db954;
+    text-decoration: none;
+    font-size: 15px;
+    margin-bottom: 25px;
+    background: none;
+    border: none;
+    cursor: pointer;
 }
 
 /* ALBUM CONTAINER */
@@ -34,7 +52,7 @@ body {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
     gap: 22px;
-    padding: 10px 30px 40px;
+    padding: 10px 0 40px;
 }
 
 /* ALBUM CARD */
@@ -72,22 +90,84 @@ body {
     margin-top: 6px;
 }
 
-/* MOBILE */
+/* ALBUM SONGS HEADER */
+
+.album-header {
+    margin-bottom: 30px;
+}
+
+/* SONG CONTAINER */
+
+.song-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* SONG CARD */
+
+.song-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 12px;
+    background: #202020;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.song-card:hover {
+    background: #303030;
+}
+
+.song-card img {
+    width: 55px;
+    height: 55px;
+    object-fit: cover;
+    border-radius: 7px;
+}
+
+/* SONG INFORMATION */
+
+.song-info h3 {
+    font-size: 16px;
+    margin-bottom: 6px;
+}
+
+.song-info p {
+    color: #aaa;
+    font-size: 13px;
+}
+
+/* COMING SOON */
+
+.coming-soon {
+    color: #aaa;
+    padding: 25px 0;
+}
+
+/* MOBILE RESPONSIVE */
 
 @media (max-width: 600px) {
 
-    .albums-header {
+    body {
         padding: 20px;
     }
 
-    .albums-header h1 {
+    .albums-header {
+        padding: 20px 0;
+    }
+
+    .albums-header h1,
+    .album-header h1 {
         font-size: 26px;
     }
 
     .albums-container {
         grid-template-columns: repeat(2, 1fr);
         gap: 12px;
-        padding: 10px 15px 30px;
+        padding: 10px 0 30px;
     }
 
     .album-card {

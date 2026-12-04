@@ -9,74 +9,101 @@
 </head>
 <body>
 
-    <header class="genre-header">
-        <h1>Explore Genres</h1>
-        <p>Choose your favourite music vibe 🎧</p>
-    </header>
+    <!-- GENRE LIST SECTION -->
+    <section id="genresSection">
 
-    <main class="genre-container">
+        <header class="genre-header">
+            <a href="home.html" class="back-btn">← Back to Home</a>
 
-        <a href="genre-songs.html?genre=gujarati" class="genre-card">
-            <img src="../assets/gujarati.jfif" alt="Gujarati">
-            <h2>Gujarati</h2>
-        </a>
+            <h1>Explore Genres</h1>
+            <p>Choose your favourite music vibe 🎧</p>
+        </header>
 
-        <a href="genre-songs.html?genre=punjabi" class="genre-card">
-            <img src="../assets/punjabi.jfif" alt="Punjabi">
-            <h2>Punjabi</h2>
-        </a>
+        <main class="genre-container">
 
-        <a href="genre-songs.html?genre=telugu" class="genre-card">
-            <img src="../assets/teulgu.jfif" alt="Telugu">
-            <h2>Telugu</h2>
-        </a>
+            <a href="?genre=gujarati" class="genre-card">
+                <img src="../assets/gujarati.jfif" alt="Gujarati">
+                <h2>Gujarati</h2>
+            </a>
 
-        <a href="genre-songs.html?genre=sad" class="genre-card">
-            <img src="../assets/sad.jfif" alt="Sad">
-            <h2>Sad</h2>
-        </a>
+            <a href="?genre=punjabi" class="genre-card">
+                <img src="../assets/punjabi.jfif" alt="Punjabi">
+                <h2>Punjabi</h2>
+            </a>
 
-        <a href="genre-songs.html?genre=devotional" class="genre-card">
-            <img src="../assets/banner.jfif" alt="Devotional">
-            <h2>Devotional</h2>
-        </a>
+            <a href="?genre=telugu" class="genre-card">
+                <img src="../assets/teulgu.jfif" alt="Telugu">
+                <h2>Telugu</h2>
+            </a>
 
-        <a href="genre-songs.html?genre=romantic" class="genre-card">
-            <img src="../assets/Saibo (Times of Music Version).jfif" alt="Romantic">
-            <h2>Romantic</h2>
-        </a>
+            <a href="?genre=sad" class="genre-card">
+                <img src="../assets/sad.jfif" alt="Sad">
+                <h2>Sad</h2>
+            </a>
 
-        <a href="genre-songs.html?genre=party" class="genre-card">
-            <img src="../assets/rock image.jfif" alt="Party">
-            <h2>Party</h2>
-        </a>
+            <a href="?genre=devotional" class="genre-card">
+                <img src="../assets/banner.jfif" alt="Devotional">
+                <h2>Devotional</h2>
+            </a>
 
-        <a href="genre-songs.html?genre=bollywood" class="genre-card">
-            <img src="../assets/banner.jfif" alt="Bollywood">
-            <h2>Bollywood</h2>
-        </a>
+            <a href="?genre=romantic" class="genre-card">
+                <img src="../assets/Saibo (Times of Music Version).jfif" alt="Romantic">
+                <h2>Romantic</h2>
+            </a>
 
-        <a href="genre-songs.html?genre=classical" class="genre-card">
-            <img src="../assets/shaan.jfif" alt="Classical">
-            <h2>Classical</h2>
-        </a>
+            <a href="?genre=party" class="genre-card">
+                <img src="../assets/rock image.jfif" alt="Party">
+                <h2>Party</h2>
+            </a>
 
-        <a href="genre-songs.html?genre=ghazal" class="genre-card">
-            <img src="../assets/mohmad-rafi.jfif" alt="Ghazal">
-            <h2>Ghazal</h2>
-        </a>
+            <a href="?genre=bollywood" class="genre-card">
+                <img src="../assets/banner.jfif" alt="Bollywood">
+                <h2>Bollywood</h2>
+            </a>
 
-        <a href="genre-songs.html?genre=lofi" class="genre-card">
-            <img src="../assets/pop music.jfif" alt="Lo-fi">
-            <h2>Lo-fi</h2>
-        </a>
+            <a href="?genre=classical" class="genre-card">
+                <img src="../assets/shaan.jfif" alt="Classical">
+                <h2>Classical</h2>
+            </a>
 
-        <a href="genre-songs.html?genre=90s" class="genre-card">
-            <img src="../assets/90's.jfif" alt="90s Hits">
-            <h2>90s Hits</h2>
-        </a>
+            <a href="?genre=ghazal" class="genre-card">
+                <img src="../assets/mohmad-rafi.jfif" alt="Ghazal">
+                <h2>Ghazal</h2>
+            </a>
 
-    </main>
+            <a href="?genre=lofi" class="genre-card">
+                <img src="../assets/pop music.jfif" alt="Lo-fi">
+                <h2>Lo-fi</h2>
+            </a>
+
+            <a href="?genre=90s" class="genre-card">
+                <img src="../assets/90's.jfif" alt="90s Hits">
+                <h2>90s Hits</h2>
+            </a>
+
+        </main>
+    </section>
+
+    <!-- GENRE SONGS SECTION -->
+    <section id="genreSongsSection" style="display:none;">
+
+        <header class="songs-header">
+            <button type="button" class="back-btn" onclick="showGenres()">
+                ← Back to Genres
+            </button>
+
+            <h1 id="genreTitle">Genre Songs</h1>
+
+            <p>Listen to your favourite music 🎧</p>
+        </header>
+
+        <main class="songs-page">
+            <div class="song-container" id="songContainer"></div>
+        </main>
+
+    </section>
+
+    <script src="../javascript/genres.js"></script>
 
 </body>
 </html>

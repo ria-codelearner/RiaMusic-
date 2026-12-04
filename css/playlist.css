@@ -1,3 +1,4 @@
+/* Common CSS */
 * {
     margin: 0;
     padding: 0;
@@ -11,6 +12,7 @@ body {
     padding: 30px;
 }
 
+/* Playlist List Page */
 .playlist-header {
     margin-bottom: 35px;
 }
@@ -63,6 +65,84 @@ body {
     font-size: 13px;
 }
 
+/* Playlist Songs Page */
+.playlist-songs-header {
+    margin-bottom: 30px;
+}
+
+/* BACK BUTTON */
+
+.back-btn {
+    display: inline-block;
+    color: #1db954;
+    text-decoration: none;
+    font-size: 15px;
+    margin-bottom: 25px;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+
+.back-btn:hover {
+    text-decoration: none;
+}
+
+.playlist-songs-header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.playlist-songs-header p {
+    color: #aaa;
+    font-size: 15px;
+}
+
+/* Song List */
+.song-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.song-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 12px;
+    background: #202020;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.song-card:hover {
+    background: #303030;
+}
+
+.song-card img {
+    width: 55px;
+    height: 55px;
+    object-fit: cover;
+    border-radius: 7px;
+}
+
+.song-info h3 {
+    font-size: 16px;
+    margin-bottom: 6px;
+}
+
+.song-info p {
+    color: #aaa;
+    font-size: 13px;
+}
+
+.coming-soon {
+    color: #aaa;
+    padding: 25px 0;
+}
+
+/* Mobile Responsive */
 @media (max-width: 600px) {
     body {
         padding: 18px;

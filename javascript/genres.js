@@ -3,6 +3,7 @@ const genreSongs = {
     gujarati: [],
     punjabi: [],
     telugu: [],
+
     sad: [
         {
             id: "khat",
@@ -36,7 +37,7 @@ const genreSongs = {
             artist: "Palash Sen",
             file: "../audio/Saibo__Times_of_Music_Version_.mp3",
             cover: "../assets/Saibo (Times of Music Version).jfif"
-        },
+        }
     ],
 
     party: [],
@@ -47,24 +48,40 @@ const genreSongs = {
     "90s": []
 };
 
-// GET SELECTED GENRE
 
-const params = new URLSearchParams(window.location.search);
-const genre = params.get("genre");
+// HTML ELEMENTS
+
+const genresSection = document.getElementById("genresSection");
+const genreSongsSection = document.getElementById("genreSongsSection");
 
 const genreTitle = document.getElementById("genreTitle");
 const songContainer = document.getElementById("songContainer");
 
-const songs = genreSongs[genre];
 
-if (songs) {
+// SHOW GENRE SONGS
+
+function showGenreSongs(key) {
+
+    const songs = genreSongs[key];
+
+    genresSection.style.display = "none";
+    genreSongsSection.style.display = "block";
+
+    songContainer.innerHTML = "";
+
+    if (!songs) {
+        genreTitle.textContent = "Genre Not Found";
+        songContainer.textContent = "Please select a valid genre.";
+        return;
+    }
 
     genreTitle.textContent =
-        genre.charAt(0).toUpperCase() + genre.slice(1) + " Songs";
+        key.charAt(0).toUpperCase() + key.slice(1) + " Songs";
 
     if (songs.length === 0) {
         songContainer.innerHTML =
             "<p>Coming Soon! Songs will be added here. 🎵</p>";
+        return;
     }
 
     songs.forEach((song, index) => {
@@ -90,9 +107,64 @@ if (songs) {
 
         songContainer.appendChild(card);
     });
+}
 
-} else {
 
-    genreTitle.textContent = "Genre Not Found";
-    songContainer.textContent = "Please select a valid genre.";
+// BACK TO GENRES
+
+function showGenres() {
+
+    genresSection.style.display = "block";
+    genreSongsSection.style.display = "none";
+
+    window.history.pushState({}, "", window.location.pathname);
+}
+
+
+// GENRE CARD CLICK
+
+document.querySelectorAll(".genre-card").forEach(card => {
+
+    card.addEventListener("click", function(event) {
+
+        event.preventDefault();
+
+        const url = new URL(this.href);
+        const selectedGenre = url.searchParams.get("genre");
+
+        window.history.pushState(
+            {},
+            "",
+            "?genre=" + selectedGenre
+        );
+
+        showGenreSongs(selectedGenre);
+    });
+
+});
+
+
+// BROWSER BACK / FORWARD
+
+window.addEventListener("popstate", function() {
+
+    const key = new URLSearchParams(window.location.search).get("genre");
+
+    if (key) {
+        showGenreSongs(key);
+    } else {
+        genresSection.style.display = "block";
+        genreSongsSection.style.display = "none";
+    }
+
+});
+
+
+// DIRECT URL OPEN
+
+const params = new URLSearchParams(window.location.search);
+const selectedGenre = params.get("genre");
+
+if (selectedGenre) {
+    showGenreSongs(selectedGenre);
 }

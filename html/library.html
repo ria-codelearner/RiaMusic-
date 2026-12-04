@@ -8,44 +8,59 @@
 </head>
 <body>
 
-    <header class="library-header">
-        <h1>My Library 🎧</h1>
-        <p>Your music collection in one place</p>
-    </header>
+    <!-- Library Section -->
+    <section id="librarySection">
 
-    <main class="library-container">
+        <header class="library-header">
+            <a href="home.html" class="back-btn">← Back to Home</a>
 
-        <a href="liked-songs.html" class="library-card">
-            <div class="library-icon">💚</div>
-            <h2>Liked Songs</h2>
-            <p>All the songs you love</p>
-        </a>
+            <h1>My Library 🎧</h1>
+            <p>Your music collection in one place</p>
+        </header>
 
-        <a href="playlist.html" class="library-card">
-            <div class="library-icon">🎵</div>
-            <h2>My Playlists</h2>
-            <p>Explore your playlists</p>
-        </a>
+        <main class="library-container">
 
-        <a href="albums.html" class="library-card">
-            <div class="library-icon">💿</div>
-            <h2>Albums</h2>
-            <p>Explore your favourite albums</p>
-        </a>
+            <a href="?section=liked" class="library-card">
+                <div class="library-icon">💚</div>
+                <h2>Liked Songs</h2>
+                <p>All the songs you love</p>
+            </a>
 
-        <a href="artists.html" class="library-card">
-            <div class="library-icon">🎤</div>
-            <h2>Artists</h2>
-            <p>Discover your favourite artists</p>
-        </a>
+            <a href="albums.html" class="library-card">
+                <div class="library-icon">💿</div>
+                <h2>Albums</h2>
+                <p>Explore your favourite albums</p>
+            </a>
 
-        <a href="recents.html" class="library-card">
-            <div class="library-icon">🕒</div>
-            <h2>Recently Played</h2>
-            <p>Listen to your recent songs</p>
-        </a>
+            <a href="artists.html" class="library-card">
+                <div class="library-icon">🎤</div>
+                <h2>Artists</h2>
+                <p>Discover your favourite artists</p>
+            </a>
+        </main>
 
-    </main>
+    </section>
+
+    <!-- Liked Songs Section -->
+    <section id="likedSongsSection" style="display: none;">
+
+        <header class="liked-header">
+            <button type="button" class="back-btn" onclick="showLibrary()">
+                ← Back to Library
+            </button>
+
+            <h1>💚 Liked Songs</h1>
+            <p>Your favourite songs in one place</p>
+        </header>
+
+        <main class="liked-page">
+            <div class="liked-song-container" id="likedSongContainer">
+            </div>
+        </main>
+
+    </section>
+
+    <script src="../javascript/liked-songs.js"></script>
 
 </body>
 </html>
