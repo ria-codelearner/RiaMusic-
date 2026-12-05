@@ -1,51 +1,147 @@
 const genreSongs = {
 
-    gujarati: [],
-    punjabi: [],
-    telugu: [],
-
-    sad: [
+    gujarati: [
         {
-            id: "khat",
-            name: "Khat",
-            artist: "Navjot Ahuja",
-            file: "../audio/Khat.mp3",
-            cover: "../assets/Khat.jfif"
+            id: "saibo_re",
+            name: "Saibo Re",
+            artist: "Kirtidan Gadhvi, Priya Saraiya",
+            file: "../audio/Saibo Re.mp3",
+            cover: "../assets/saibo_re.jfif"
+        },
+        {
+            id: "haye_hali_ave",
+            name: "Tu_Haye_Hali_Ave",
+            artist: "Jigardan Gadhavi, Om Baraiya, Rahul Munjariya",
+            file: "",
+            cover: "../assets/tu_haye_hali_ave.jfif"
+        }
+    ],
+    punjabi: [
+        {
+            id: "saajna_raazi",
+            name: "Saajna Raazi",
+            artist: "Satinder Sartaaj",
+            file: "../audio/Saajna Raazi.mp3",
+            cover: "../assets/saajan_raazi.jfif"
+        },
+        {
+            id: "jind_mahi",
+            name: "Jind Mahi",
+            artist: "Malkit Singh",
+            file: "../audio/Jind Mahi.mp3",
+            cover: "../assets/jind_mahi.jfif"
+        }
+    ],
+    telugu: [
+        {
+            id: "vachindamma",
+            name: "Vachindamma",
+            artist: "Sid Sriram",
+            file: "../audio/Vachindamma.mp3",
+            cover: "../assets/vachindamma.jfif"
+        },
+        {
+            id: "shiva",
+            name: "Shiva Thandavame",
+            artist: "Jakes Bejoy",
+            file: "../audio/Shiva Thandavame.mp3",
+            cover: "../assets/shiva.jfif"
         }
     ],
 
-    devotional: [],
+    sad: [
+        {
+            id: "jaan_nisaar",
+            name: "Jaan Nisaar",
+            artist: "Arjit Singh",
+            file: "../audio/Jaan Nisaar.mp3",
+            cover: "../assets/jaan_nisaar.jfif"
+        },
+        {
+            id: "jeena_jeena",
+            name: "Jeena Jeena",
+            artist: "Atif Aslam",
+            file: "../audio/Jeena Jeena.mp3",
+            cover: "../assets/jeena_jeena.jfif"
+        }
+    ],
+
+    devotional: [
+        {
+            id: "namo_namo",
+            name: "Namo Namo",
+            artist: "Amit Trivedi",
+            file: "../audio/Namo Namo.mp3",
+            cover: "../assets/namo_namo.jfif"
+        },
+        {
+            id: "palanhare",
+            name: "O Paalanhare",
+            artist: "Lata Mangeshkar, Udit Narayan",
+            file: "../audio/O Paalanhare.mp3",
+            cover: "../assets/palanhare.jfif"
+        },
+        {
+            id: "mourya",
+            name: "Morya ke darshan mein",
+            artist: "",
+            file: "../audio/Morya ke darshan mein.mp3",
+            cover: "../assets/mourya.jfif"
+        },
+        {
+            id: "mataji",
+            name: "O Maa",
+            artist: "Kinjal Dave",
+            file: "../audio/O Maa.mp3",
+            cover: "../assets/mataji.jfif"
+        }
+    ],
 
     romantic: [
         {
-            id: "bavra-mann",
-            name: "Bavra Mann",
-            artist: "Swanand Kirkire",
-            file: "../audio/Bavra-maan.mp3",
-            cover: "../assets/bavra-mann.jfif"
-        },
-        {
-            id: "dooron-dooron",
-            name: "Dooron Dooron",
-            artist: "Paresh Pahuja",
-            file: "../audio/Dooron Dooron Unplugged.mp3",
-            cover: "../assets/dooron dooron.jfif"
+            id: "apna_bana_le",
+            name: "Apna Bana Le",
+            artist: "Arjit Singh",
+            file: "../audio/Apna Bana Le.mp3",
+            cover: "../assets/apna_bana_le.jfif"
         },
         {
             id: "saibo",
             name: "Saibo",
-            artist: "Palash Sen",
-            file: "../audio/Saibo__Times_of_Music_Version_.mp3",
-            cover: "../assets/Saibo (Times of Music Version).jfif"
+            artist: "Tochi Raina, Shreya Ghoshal",
+            file: "../audio/saibo.mp3",
+            cover: "../assets/saibo.jfif"
         }
     ],
 
-    party: [],
-    bollywood: [],
-    classical: [],
+    party: [
+        {
+            id: "popat",
+            name: "Popat",
+            artist: "Rakesh Barot & Jahnvi Shimankar",
+            file: "",
+            cover: "../assets/popat.jfif"
+        }
+    ],
+
+    bollywood: [
+        {
+            id: "",
+            name: "",
+            artist: "",
+            file: "",
+            cover: "",
+        }
+    ],
+
+    classical: [
+        {
+            
+        }
+    ],
     ghazal: [],
     lofi: [],
-    "90s": []
+    marathi: []
 };
 
 
