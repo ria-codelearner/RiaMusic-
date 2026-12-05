@@ -16,6 +16,7 @@ const genreSongs = {
             cover: "../assets/tu_haye_hali_ave.jfif"
         }
     ],
+
     punjabi: [
         {
             id: "saajna_raazi",
@@ -32,6 +33,7 @@ const genreSongs = {
             cover: "../assets/jind_mahi.jfif"
         }
     ],
+
     telugu: [
         {
             id: "vachindamma",
@@ -126,22 +128,60 @@ const genreSongs = {
 
     bollywood: [
         {
-            id: "",
-            name: "",
-            artist: "",
+            id: "channa_ve",
+            name: "Channa Ve",
+            artist: "Mansheel Gujral, Akhil Sachdeva",
             file: "",
-            cover: "",
+            cover: "../assets/channa_ve.jfif",
         }
     ],
 
     classical: [
         {
-            
+            id: "aaj_ibaadat",
+            name: "Aaj Ibaadat",
+            artist: "Javed Bashir",
+            file: "",
+            cover: "../assets/aaj_ibaadat.jfif"
         }
     ],
-    ghazal: [],
-    lofi: [],
-    marathi: []
+
+    ghazal: [
+        {
+            id: "hoshwalon_ko",
+            name: "Hoshwalon Ko Khabar Kya",
+            artist: "Jagjit Singh",
+            file: "",
+            cover: "../assets/hoshwalon.jfif"
+        },
+        {
+            id: "apki_ankhon",
+            name: "Apki Ankhon Mein",
+            artist: "Kishore Kumar aur Lata Mangeshkar",
+            file: "",
+            cover: "../assets/apki_ankhon.jfif"
+        }
+    ],
+
+    lofi: [
+        {
+            id: "lofi_1",
+            name: "Saudebaazi",
+            artist: "Javed Ali",
+            file: "",
+            cover: "../assets/lofi_1.jfif"
+        }
+    ],
+
+    marathi: [
+        {
+            id: "yad_lagla",
+            name: "Yad Lagla",
+            artist: "Ajay Gogavale",
+            file: "",
+            cover: "../assets/yad_lagla.jfif"
+        }
+    ]
 };
 
 

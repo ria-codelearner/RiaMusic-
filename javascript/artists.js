@@ -7,7 +7,7 @@ const artists = {
         name: "Shreya Ghoshal",
         songs: [
             ["Vaaroon Forever", "../audio/Vaaroon Forever.mp3", "../assets/vaaroon forever.jfif"],
-            ["Saibo", "../audio/Saibo__Times_of_Music_Version_.mp3", "../assets/Saibo (Times of Music Version).jfif"]
+            ["Saibo", "../audio/saibo.mp3", "../assets/saibo.jfif"]
         ]
     },
     sonu: {

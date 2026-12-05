@@ -1,29 +1,10 @@
 const albumSongs = {
     romantic: [
         {
-            id: "bavra-mann",
-            name: "Bavra Mann",
-            artist: "Swanand Kirkire",
-            file: "../audio/Bavra-maan.mp3",
-            cover: "../assets/bavra-mann.jfif"
-        },
-        {
-            id: "dooron-dooron",
-            name: "Dooron Dooron",
-            artist: "Local Train",
-            file: "../audio/Dooron Dooron Unplugged.mp3",
-            cover: "../assets/dooron dooron.jfif"
-        },
-        {
-            id: "saibo",
-            name: "Saibo",
-            artist: "Shreya Ghoshal",
-            file: "../audio/Saibo__Times_of_Music_Version_.mp3",
-            cover: "../assets/Saibo (Times of Music Version).jfif"
         }
     ],
 
-    "90s": [],
+    90: [],
     punjabi: [],
     gujarati: [],
     bollywood: [],
